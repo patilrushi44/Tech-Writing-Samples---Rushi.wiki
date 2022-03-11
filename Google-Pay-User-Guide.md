@@ -1,3 +1,6 @@
 # Introduction
 ## Download google pay
-folllow the steps to download google pay from google play store.
+Follow the steps to download google pay from google play store.
+
+| col1 | Col2 |
+---| --- |
